@@ -6,6 +6,7 @@
 
 ## 精神安定
 - [本の虫](http://cpplover.blogspot.jp/)
+- [らびたんぶらぶら](http://ootocoidea3.rssing.com/chan-3344460/latest.php)
 - [イラストのまとめのページ | #プリキュア版深夜の真剣お絵描き60分一本勝負 まとめのページ](http://sakuramochi.mydns.jp/precure/1draw-collections/)
 - [実況ろだアニメ](http://a.jlab2.net/)
 - [人生って別にそんなにつらいものじゃないよ](http://anond.hatelabo.jp/20140222003624)
@@ -26,7 +27,6 @@
 - [ウイングガンダムゼロ(EW版)](http://winggundamzeroew.wix.com/wgzew)
 - [水面下の夢](http://yumechi0525.hatenablog.com/)
 - [みきめも。](http://mikinano7.hateblo.jp/)
-- [ちゃっくのメモ帳](http://chakku.hatenablog.com/)
 
 ## web
 - [Champion タップ！](http://tap.akitashoten.co.jp/)
