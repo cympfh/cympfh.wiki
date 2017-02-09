@@ -4,6 +4,10 @@
 - [Animetick / アニメティック - アニメ視聴管理サービス](http://animetick.net/)
 - [折りばらウェブサイト・折りばらの折り方の紹介](http://www.fukuyama-th.hiroshima-c.ed.jp/link/oribara/)
 
+## 機械学習
+- [Elix Tech Blog](https://elix-tech.github.io/)
+- [ご注文は機械学習ですか？](http://musyoku.github.io/)
+
 ## 精神安定
 - [本の虫](http://cpplover.blogspot.jp/)
 - [らびたんぶらぶら](http://ootocoidea3.rssing.com/chan-3344460/latest.php)
