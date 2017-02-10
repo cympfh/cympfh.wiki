@@ -7,6 +7,7 @@
 ## 機械学習
 - [Elix Tech Blog](https://elix-tech.github.io/)
 - [ご注文は機械学習ですか？](http://musyoku.github.io/)
+- [終末 A.I.](http://ksksksks2.hatenadiary.jp/)
 
 ## 精神安定
 - [本の虫](http://cpplover.blogspot.jp/)
