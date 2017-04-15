@@ -39,4 +39,4 @@
 - [やわらかスピリッツ](http://yawaspi.com/index.html)
 - [マッグガーデン・コミック・オンライン - 全部無料で読める！　マンガの庭！](http://comic.mag-garden.co.jp/blade/)
 - [トーチweb](http://www.to-ti.in/)
-- [ぽこぽこ - ホメられて伸びるタイプのweb連載空間](http://www.poco2.jp/)
+- [Ohta Web Comic [太田出版のウェブ漫画]](http://webcomic.ohtabooks.com/?utm_source=poco2.jp&utm_campaign=redirect)
