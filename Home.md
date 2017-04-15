@@ -16,8 +16,6 @@
 - [実況ろだアニメ](http://a.jlab2.net/)
 - [人生って別にそんなにつらいものじゃないよ](http://anond.hatelabo.jp/20140222003624)
     - [コピペ](http://cympfh.tumblr.com/post/159452837345/人生って別にそんなにつらいものじゃないよ)
-- [ニコニコ動画のドワンゴで働いた社員が内情を暴露！安い給料にツイッターの監視！非正規雇用の使い倒しも！「僕がドワンゴをやめた理由」｜真実を探すブログ](http://saigaijyouhou.com/blog-entry-7853.html)
-- [大学でフロントエンドエンジニアは評価されない](https://news.kimamass.com/%E5%A4%A7%E5%AD%A6%E3%81%A7%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AF%E8%A9%95%E4%BE%A1%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84)
 
 ## フォロワ
 - [シルルＡ](http://m-pe.tv/u/page.php?uid=searial&id=1)
@@ -30,9 +28,7 @@
     - [Aixaxia.net](http://aixaxia.net/)
     - [Hello World](http://helloworld.soragoto.net/index.html)
 - [ハブ君の寝言](http://d.hatena.ne.jp/hab_kun/)
-- [ウイングガンダムゼロ(EW版)](http://winggundamzeroew.wix.com/wgzew)
 - [水面下の夢](http://yumechi0525.hatenablog.com/)
-- [みきめも。](http://mikinano7.hateblo.jp/)
 
 ## web
 - [Champion タップ！](http://tap.akitashoten.co.jp/)
