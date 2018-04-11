@@ -7,9 +7,8 @@
 - [らびたんぶらぶら](http://ootocoidea3.rssing.com/chan-3344460/latest.php)
 - [イラストのまとめのページ | #プリキュア版深夜の真剣お絵描き60分一本勝負 まとめのページ](http://sakuramochi.mydns.jp/precure/1draw-collections/)
 - [実況ろだアニメ](http://a.jlab2.net/)
-- [人生って別にそんなにつらいものじゃないよ](http://anond.hatelabo.jp/20140222003624)
-    - [コピペ](http://cympfh.tumblr.com/post/159452837345/人生って別にそんなにつらいものじゃないよ)\
-- [ゲームボーイ](https://www.nintendo.co.jp/n02/dmg/)
+- [人生って別にそんなにつらいものじゃないよ (ミラー)](http://cympfh.tumblr.com/post/159452837345/人生って別にそんなにつらいものじゃないよ)
+- [ゲームボーイの説明書 (nintendo.co.jp)](https://www.nintendo.co.jp/n02/dmg/)
 
 ## フォロワ
 - [シルルＡ](http://m-pe.tv/u/page.php?uid=searial&id=1)
