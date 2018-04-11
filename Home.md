@@ -13,14 +13,10 @@
 ## フォロワ
 - [シルルＡ](http://m-pe.tv/u/page.php?uid=searial&id=1)
   - [私のひそかな庭](http://searial.web.fc2.com/)
-- [ぬまくん.net](http://xn--y8jxcsc8d.net/)
 - [The blog with no name](http://garasubo.github.io/hexo/)
-  - [garasubo's note](http://garasubo.github.com/)
-- [autotaker's blog](http://autotaker.hatenablog.com/entry/2014/03/08/220335)
+- [autotaker's blog](http://autotaker.hatenablog.com/)
 - [Ordered Dream](http://liephia.hatenadiary.jp/)
     - [Aixaxia.net](http://aixaxia.net/)
-    - [Hello World](http://helloworld.soragoto.net/index.html)
-- [ハブ君の寝言](http://d.hatena.ne.jp/hab_kun/)
 - [水面下の夢](http://yumechi0525.hatenablog.com/)
 
 ## web
