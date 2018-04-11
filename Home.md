@@ -1,7 +1,5 @@
 ## 便利
-- [ないんたん天気予報＠東京](http://sx9.jp/weather/tokyo.html)
 - [Kindleのセールのリスト](http://yapi.ta2o.net/kndlsl/)
-- [Animetick / アニメティック - アニメ視聴管理サービス](http://animetick.net/)
 - [折りばらウェブサイト・折りばらの折り方の紹介](http://www.fukuyama-th.hiroshima-c.ed.jp/link/oribara/)
 
 ## 機械学習
