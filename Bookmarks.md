@@ -1,6 +1,6 @@
-## 便利
-- [Kindleのセールのリスト](http://yapi.ta2o.net/kndlsl/)
-- [折りばらウェブサイト・折りばらの折り方の紹介](http://www.fukuyama-th.hiroshima-c.ed.jp/link/oribara/)
+## manga
+- [なんで生きてるかわからない人 和泉澄25歳](http://www.zenyon.jp/lib/top.php?id=127)
+- [推しが武道館いってくれたら死ぬ](https://comic-ryu.jp/_oshi/)
 
 ## 精神安定
 - [本の虫](http://cpplover.blogspot.jp/)
@@ -19,14 +19,3 @@
 - [Ordered Dream](http://liephia.hatenadiary.jp/)
     - [Aixaxia.net](http://aixaxia.net/)
 - [水面下の夢](http://yumechi0525.hatenablog.com/)
-
-## web
-- [Champion タップ！](http://tap.akitashoten.co.jp/)
-- [楽園 | 白泉社](http://www.hakusensha.co.jp/rakuen/)
-- [ガンガンONLINE | SQUARE ENIX](http://www.ganganonline.com/)
-- [合同漫画誌炭素web増刊](http://tanso.dojin.com/)
-- [まんがライフWIN](http://mangalifewin.takeshobo.co.jp/)
-- [やわらかスピリッツ](http://yawaspi.com/index.html)
-- [マッグガーデン・コミック・オンライン - 全部無料で読める！　マンガの庭！](http://comic.mag-garden.co.jp/blade/)
-- [トーチweb](http://www.to-ti.in/)
-- [Ohta Web Comic [太田出版のウェブ漫画]](http://webcomic.ohtabooks.com/?utm_source=poco2.jp&utm_campaign=redirect)
