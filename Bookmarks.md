@@ -11,7 +11,7 @@
 - [ゲームボーイの説明書 (nintendo.co.jp)](https://www.nintendo.co.jp/n02/dmg/)
 - [■楽しいことがなくなった人間はどうすればいいの？](https://anond.hatelabo.jp/20171125180307)
 
-## フォロワ
+## blogs
 - [シルルＡ](http://m-pe.tv/u/page.php?uid=searial&id=1)
   - [私のひそかな庭](http://searial.web.fc2.com/)
 - [The blog with no name](http://garasubo.github.io/hexo/)
