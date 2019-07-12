@@ -18,4 +18,5 @@
 - [autotaker's blog](http://autotaker.hatenablog.com/)
 - [Ordered Dream](http://liephia.hatenadiary.jp/)
     - [Aixaxia.net](http://aixaxia.net/)
+- [penzant hatena blog](https://penzant.hatenadiary.com/)
 - [水面下の夢](http://yumechi0525.hatenablog.com/)
