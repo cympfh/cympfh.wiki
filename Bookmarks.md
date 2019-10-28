@@ -1,7 +1,11 @@
 ## manga
-- [なんで生きてるかわからない人 和泉澄25歳](http://www.zenyon.jp/lib/top.php?id=127)
+- X [なんで生きてるかわからない人 和泉澄25歳](http://www.zenyon.jp/lib/top.php?id=127)
 - [推しが武道館いってくれたら死ぬ](https://comic-ryu.jp/_oshi/)
 - [ご飯は私を裏切らない](https://web-ace.jp/youngaceup/contents/1000121/)
+
+## Blogs
+- [大トロ](http://blog.otoro.net/)
+- [Netflix TechBlog](https://medium.com/netflix-techblog)
 
 ## 精神安定
 - [本の虫](http://cpplover.blogspot.jp/)
