@@ -3,6 +3,7 @@
 - [推しが武道館いってくれたら死ぬ](https://comic-ryu.jp/_oshi/)
 - [ご飯は私を裏切らない](https://web-ace.jp/youngaceup/contents/1000121/)
 - http://to-ti.in/product/mariakodama
+- https://www.hakusensha.co.jp/rakuen/vol30/calendar.php
 
 ## Blogs
 - [大トロ](http://blog.otoro.net/)
