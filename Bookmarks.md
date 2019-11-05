@@ -9,12 +9,10 @@
 ## Blogs
 - [大トロ](http://blog.otoro.net/)
 - [Netflix TechBlog](https://medium.com/netflix-techblog)
+- [本の虫](http://cpplover.blogspot.jp/)
+- [今日の一枚](http://diary.fc2.com/cgi-sys/ed.cgi/kazuharoom/)
 
 ## 精神安定
-- [本の虫](http://cpplover.blogspot.jp/)
-- [らびたんぶらぶら](http://ootocoidea3.rssing.com/chan-3344460/latest.php)
-- [イラストのまとめのページ | #プリキュア版深夜の真剣お絵描き60分一本勝負 まとめのページ](http://sakuramochi.mydns.jp/precure/1draw-collections/)
-- [実況ろだアニメ](http://a.jlab2.net/)
 - [人生って別にそんなにつらいものじゃないよ (ミラー)](http://cympfh.tumblr.com/post/159452837345/人生って別にそんなにつらいものじゃないよ)
 - [ゲームボーイの説明書 (nintendo.co.jp)](https://www.nintendo.co.jp/n02/dmg/)
 - [■楽しいことがなくなった人間はどうすればいいの？](https://anond.hatelabo.jp/20171125180307)
