@@ -5,6 +5,7 @@
 - [児玉まりあ文学集成](http://to-ti.in/product/mariakodama)
 - [楽園web](https://www.hakusensha.co.jp/rakuen/vol30/calendar.php)
 - [僕の心のヤバイやつ](https://mangacross.jp/comics/yabai)
+- [月曜日の友達](https://yawaspi.com/tomodachi/index.html)
 
 ## Blogs
 - [大トロ](http://blog.otoro.net/)
