@@ -1,14 +1,13 @@
 ## manga
-- X [なんで生きてるかわからない人 和泉澄25歳](http://www.zenyon.jp/lib/top.php?id=127)
 - [推しが武道館いってくれたら死ぬ](https://comic-ryu.jp/_oshi/)
 - [ご飯は私を裏切らない](https://web-ace.jp/youngaceup/contents/1000121/)
 - [児玉まりあ文学集成](http://to-ti.in/product/mariakodama)
 - [楽園web](https://www.hakusensha.co.jp/rakuen/vol30/calendar.php)
 - [僕の心のヤバイやつ](https://mangacross.jp/comics/yabai)
-- [月曜日の友達](https://yawaspi.com/tomodachi/index.html)
+- X [なんで生きてるかわからない人 和泉澄25歳](http://www.zenyon.jp/lib/top.php?id=127)
+- X [月曜日の友達](https://yawaspi.com/tomodachi/index.html)
 
 ## Blogs
-- [大トロ](http://blog.otoro.net/)
 - [Netflix TechBlog](https://medium.com/netflix-techblog)
 - [本の虫](http://cpplover.blogspot.jp/)
 - [今日の一枚](http://diary.fc2.com/cgi-sys/ed.cgi/kazuharoom/)
